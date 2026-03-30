@@ -19,7 +19,6 @@ struct PlayerRow: View {
                 .aspectRatio(contentMode: .fit)
                 .clipShape(Circle()).background(Circle())
                 .foregroundColor(player.team.color)
-                .frame(width: 100, height: 100)
             Text(player.name).font(.largeTitle)
             Spacer()
         }

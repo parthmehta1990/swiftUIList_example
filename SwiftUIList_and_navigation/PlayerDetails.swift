@@ -7,14 +7,17 @@
 
 import SwiftUI
 
-struct ContentView: View {
+struct PlayerDetails: View {
+    
+    var player:Player
+    
     var body: some View {
         VStack {
-            Image("gs")
+            Image(player.team.imageName)
                 .resizable()
                 .aspectRatio(contentMode: .fit)
             
-            Image("steph")
+            Image(player.imageName)
                 .clipShape(Circle())
                 .background(Circle().foregroundColor(.white))
                 .overlay(Circle().stroke( Color.white,lineWidth:4))
@@ -22,12 +25,12 @@ struct ContentView: View {
                 .padding(.bottom,-70)
                 .shadow(radius: 15)
             
-            Text("Hello")
+            Text(player.name)
                 .font(.system(size: 40)).fontWeight(.heavy)
             
-            StatText(statName: "Age", statValue: "36")
-            StatText(statName: "Height", statValue: "5'10\"")
-            StatText(statName: "Weight", statValue: "120lbs")
+            StatText(statName: "Age", statValue: "\(player.age)")
+            StatText(statName: "Height", statValue: player.height)
+            StatText(statName: "Weight", statValue: "\(player.weight) lbs")
             
             Spacer()
                 
@@ -37,5 +40,5 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView()
+    PlayerDetails(player:players[0])
 }

@@ -11,7 +11,7 @@ import SwiftUI
 struct SwiftUIList_and_navigationApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            Player_list()
         }
     }
 }
