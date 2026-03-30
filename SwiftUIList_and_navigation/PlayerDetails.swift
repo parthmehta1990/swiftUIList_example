@@ -26,7 +26,12 @@ struct PlayerDetails: View {
                 .shadow(radius: 15)
             
             Text(player.name)
-                .font(.system(size: 40)).fontWeight(.heavy)
+                .font(.system(size: 40))
+                .fontWeight(.heavy)
+                .lineLimit(1)//max line of text to be shown
+                .padding(.leading)
+                .padding(.trailing)
+                .minimumScaleFactor(0.5)//defining the min scalefactor
             
             StatText(statName: "Age", statValue: "\(player.age)")
             StatText(statName: "Height", statValue: player.height)

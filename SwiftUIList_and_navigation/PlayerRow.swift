@@ -20,6 +20,8 @@ struct PlayerRow: View {
                 .clipShape(Circle()).background(Circle())
                 .foregroundColor(player.team.color)
             Text(player.name).font(.largeTitle)
+            .lineLimit(1)//max line of text to be shown
+            .minimumScaleFactor(0.5)//defining the min scalefactor
             Spacer()
         }
     }

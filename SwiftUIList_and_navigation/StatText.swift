@@ -23,7 +23,7 @@ struct StatText: View {
                 .padding(.trailing,30)
             
             Spacer()
-        }
+        }.minimumScaleFactor(0.5)
     }
 }
 

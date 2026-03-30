@@ -13,7 +13,7 @@ struct Player_list: View {
             List(players){
                 currentPlayer in
                 NavigationLink(destination: PlayerDetails(player: currentPlayer)){
-                    PlayerRow(player:currentPlayer).frame(height: 80)
+                    PlayerRow(player:currentPlayer).frame(height: 60)
                 }
             }.navigationTitle(
                 Text("MBA Finals Players")
